@@ -11,6 +11,7 @@ We build focused, native utilities that bring the Mac and Android closer togethe
 | **[DroidFiles](https://droidfiles.app)** | macOS | Available | Android file transfer for the Mac. Your phone appears right in Finder, over USB or Wi-Fi. |
 | **[DroidBridge](https://droidbridge.net)** | macOS | Available | Your Android phone's internet on your Mac through a single USB cable. Nothing to install on the phone. |
 | **[Cleanity](https://cleanitymac.com)** | macOS | Available | A careful toolbox that keeps your Mac clean and fast. It explains every item and removes only what you choose. |
+| **[CECBridge](https://cecbridge.com)** | macOS | Available | For Macs that use a TV as their screen. A small menu bar app that puts your TV's volume, power and remote on the Mac's keyboard. |
 | **DroidAirDrop** | macOS · Android | In development | Wireless sharing between Android devices and the Mac. |
 
 ## How we work
